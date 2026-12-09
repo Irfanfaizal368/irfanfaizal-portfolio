@@ -3,6 +3,7 @@ import {
   createStartHandler,
   defaultStreamHandler,
 } from "@tanstack/react-start/server";
+import { createServerEntry } from "@tanstack/react-start/server-entry";
 import { recordRouteError } from "@/lib/error-capture.server";
 
 const handler = createStartHandler((ctx) => {
@@ -15,4 +16,8 @@ const handler = createStartHandler((ctx) => {
   return defaultStreamHandler(ctx);
 });
 
-export default handler;
+export default createServerEntry({
+  fetch(request, opts) {
+    return handler(request, opts);
+  },
+});

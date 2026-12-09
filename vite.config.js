@@ -62,7 +62,12 @@ export default defineConfig({
   },
 
   plugins: [
-    tanstackStart({ srcDirectory: "src" }),
+    tanstackStart({
+  srcDirectory: "src",
+  server: {
+    entry: "./server.js",
+  },
+}),
     nitro(),
     react(),
   ],
