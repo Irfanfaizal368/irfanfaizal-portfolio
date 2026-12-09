@@ -1,5 +1,6 @@
 
 import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import react from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
@@ -42,6 +43,12 @@ const BROWSER_PREBUNDLE = [
 ];
 
 export default defineConfig({
+  resolve: {
+    alias: {
+      "@": fileURLToPath(new URL("./src", import.meta.url)),
+    },
+  },
+
   optimizeDeps: {
     include: [...PREBUNDLE, ...BROWSER_PREBUNDLE],
   },
