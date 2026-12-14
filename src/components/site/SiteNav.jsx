@@ -33,6 +33,12 @@ export default function SiteNav({ onOpenDetails, onOpenNotes, notesCount }) {
 
   return (
     <header className="fixed right-0 top-0 z-40 flex w-full items-center justify-end gap-2 px-4 py-4 sm:gap-4 sm:px-7 sm:py-6">
+      <a
+        href="#projects"
+        className="ink-frame ink-shadow-sm rounded-full bg-card px-4 py-2 text-sm font-medium transition-transform hover:-translate-y-0.5"
+      >
+        Projects
+      </a>
       <button
         type="button"
         onClick={() => setAuto((v) => !v)}
