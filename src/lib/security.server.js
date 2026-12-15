@@ -77,7 +77,7 @@ export async function rateLimit({ key, limit, windowMs }) {
 
 export function cleanText(value, max) {
   return String(value ?? "")
-    .replace(/[\u0000-\u001f\u007f]/g, " ")
+    .replace(/[\p{ASCII}&&\p{Cc}]/gv, " ")
     .replace(/\s+/g, " ")
     .trim()
     .slice(0, max);

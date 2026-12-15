@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Irfan Faizal builds AI systems people notice, use and remember — machine learning, generative AI and full-stack engineering.",
+          "Explore Irfan Faizal’s AI engineering projects, from contract retrieval to model evaluation, with source code, demos and benchmarks.",
       },
     ],
   }),

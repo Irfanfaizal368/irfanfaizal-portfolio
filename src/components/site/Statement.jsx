@@ -16,20 +16,20 @@ export default function Statement() {
 
         <Reveal delay={160}>
           <p className="mx-auto mt-8 max-w-2xl text-[clamp(1.35rem,3.4vw,2rem)] leading-[1.35] text-foreground/90">
-            I turn ideas into <span className="marker font-medium">systems</span> people notice, use
-            and remember.
+            I build <span className="marker font-medium">AI tools</span> for teams reviewing contracts,
+            handling refunds and checking financial reports.
           </p>
         </Reveal>
 
         <Reveal delay={240}>
           <p className="hand mx-auto mt-7 max-w-xl text-xl leading-snug text-foreground/70 sm:text-2xl">
-            Some became models. Some became products. Some became tools people open every day.
+            What should a model decide, and what should code verify?
           </p>
         </Reveal>
 
         <Reveal delay={320}>
           <p className="mt-14 text-[11px] uppercase tracking-[0.3em] text-foreground/45">
-            Scroll to see what happened ↓
+            <a href="#projects">Explore five projects ↓</a>
           </p>
         </Reveal>
       </div>
